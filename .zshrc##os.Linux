@@ -139,3 +139,7 @@ export NVM_DIR="$HOME/.config/nvm"
 export PATH=~/pebble-dev/pebble-sdk-4.6-rc2-linux64/bin:$PATH
 source <(fzf --zsh)
 eval "$(zoxide init zsh)"
+
+#THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
+export SDKMAN_DIR="$HOME/.sdkman"
+[[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
