@@ -1,0 +1,13 @@
+# Omarchy plugin sources — re-clone with: omarchy plugin clone <url>
+akitaonrails.ai-usagebar https://github.com/akitaonrails/ai-usagebar
+b.okomart https://github.com/brianblakely/omarchy-plugins
+b.omashot https://github.com/brianblakely/omashot.git
+dizziee.opencode-model-usage https://github.com/JJDizz1L/dizziee.opencode-model-usage
+io.github.aryan-techie.todoist https://github.com/aryan-techie/omarchy-todoist.git
+io.github.ilyazar.plugin-control https://github.com/ilyaZar/plugin-control.git
+io.github.teevans.apple-tv-remote https://github.com/teevans/omarchy-apple-tv-remote
+sanjar.omnimedia https://github.com/sanjar-xolmatov/OmniMedia.git
+shavanced.notification-center https://github.com/Shavanced/omarchy-notification-center-plugin.git
+sollymay.protonvpn https://github.com/sollymay/omarchy-plugin-protonvpn.git
+stappmus.stochi https://github.com/stappmus/stochi.git
+yuters.flight-radar https://github.com/yuters/omarchy-flight-radar.git

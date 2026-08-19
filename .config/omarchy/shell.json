@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "idle": {
+    "screensaver": 150,
+    "lock": 300
+  },
+  "bar": {
+    "position": "top",
+    "transparent": false,
+    "centerAnchor": "omarchy.clock",
+    "layout": {
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "omarchy.workspaces"
+        },
+        {
+          "id": "sanjar.omnimedia"
+        }
+      ],
+      "center": [
+        {
+          "id": "omarchy.indicators"
+        },
+        {
+          "id": "omarchy.clock",
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "verticalFormat": "HH\n—\nmm"
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "id": "dizziee.opencode-model-usage"
+        },
+        {
+          "id": "omarchy.microphone"
+        },
+        {
+          "id": "io.github.ilyazar.plugin-control"
+        },
+        {
+          "id": "stappmus.stochi",
+          "watchlist": [
+            "AAPL",
+            "NVDA",
+            "SPCX",
+            "SPY"
+          ],
+          "defaultView": "Daily"
+        },
+        {
+          "id": "omarchy.system-update"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "io.github.teevans.apple-tv-remote"
+        },
+        {
+          "id": "akitaonrails.ai-usagebar"
+        },
+        {
+          "id": "shavanced.notification-center"
+        },
+        {
+          "id": "sollymay.protonmail"
+        },
+        {
+          "id": "io.github.aryan-techie.todoist"
+        },
+        {
+          "id": "sollymay.protonvpn"
+        },
+        {
+          "id": "omarchy.tailscale"
+        },
+        {
+          "id": "yuters.flight-radar"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "omarchy.power"
+        }
+      ]
+    }
+  },
+  "plugins": [
+    {
+      "id": "b.omashot",
+      "captureMode": "window"
+    },
+    {
+      "id": "b.okomart"
+    }
+  ]
+}

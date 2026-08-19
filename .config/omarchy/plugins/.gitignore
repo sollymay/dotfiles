@@ -1,0 +1,16 @@
+# Backup directories
+.*/
+
+# Cloned plugin repos (re-installable via sources.txt)
+akitaonrails.ai-usagebar/
+b.okomart/
+b.omashot/
+dizziee.opencode-model-usage/
+io.github.aryan-techie.todoist/
+io.github.ilyazar.plugin-control/
+io.github.teevans.apple-tv-remote/
+sanjar.omnimedia/
+shavanced.notification-center/
+sollymay.protonvpn/
+stappmus.stochi/
+yuters.flight-radar/
