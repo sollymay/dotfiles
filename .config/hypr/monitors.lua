@@ -1,1 +1,1 @@
-monitors.lua##class.laptop
+monitors.lua##class.desktop

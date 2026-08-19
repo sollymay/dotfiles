@@ -17,6 +17,10 @@
 
 -- === Application overrides ===
 
+-- SUPER+P was: Pseudo window
+hl.unbind("SUPER + P")
+o.bind("SUPER + P", "Omashot Screenshot", "omarchy-shell b.omashot show")
+
 -- SUPER+SHIFT+M was: Music (spotify)
 hl.unbind("SUPER + SHIFT + M")
 o.bind("SUPER + SHIFT + M", "Proton Mail", "omarchy-launch-or-focus proton-mail")
@@ -41,6 +45,15 @@ o.bind("SUPER + SHIFT + C", "Beeper", "omarchy-launch-or-focus beeper")
 hl.unbind("SUPER + SHIFT + S")
 o.bind("SUPER + SHIFT + S", "Music TUI", { tui = "cliamp", focus = true })
 
+-- === Fullscreen swap ===
+-- SUPER+F was: Full screen (fullscreen mode) — now full width (maximized)
+hl.unbind("SUPER + F")
+o.bind("SUPER + F", "Full width", hl.dsp.window.fullscreen({ mode = "maximized" }))
+
+-- SUPER+ALT+F was: Full width (maximized) — now full screen (fullscreen mode)
+hl.unbind("SUPER + ALT + F")
+o.bind("SUPER + ALT + F", "Full screen", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
+
 -- === Window tiling overrides ===
 
 -- SUPER+J was: Toggle window split
@@ -59,6 +72,8 @@ o.bind("SUPER + H", "Resize window left", hl.dsp.window.resize({ x = -50, y = 0,
 o.bind("SUPER + SHIFT + H", "Resize window up", hl.dsp.window.resize({ x = 0, y = -50, relative = true }))
 o.bind("SUPER + SHIFT + L", "Resize window down", hl.dsp.window.resize({ x = 0, y = 50, relative = true }))
 
+-- SUPER+SLASH was: Monitor scaling up
+hl.unbind("SUPER + SLASH")
 o.bind("SUPER + code:61", "Toggle window split", hl.dsp.layout("togglesplit"))
 
 -- SUPER+ALT+K was: Tmux keybindings
@@ -73,3 +88,4 @@ o.bind("mouse:275", "Previous track", "omarchy-shell media previous")
 
 o.bind("SHIFT + mouse:276", "Volume up", "omarchy-audio-output-volume raise", { locked = true, release = true })
 o.bind("SHIFT + mouse:275", "Volume down", "omarchy-audio-output-volume lower", { locked = true, release = true })
+o.bind("SUPER + SHIFT + T", "Toggle Todoist", "omarchy-shell shell toggle io.github.aryan-techie.todoist")
