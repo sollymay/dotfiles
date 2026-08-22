@@ -1,33 +1,15 @@
 {
-  "version": 1,
-  "idle": {
-    "screensaver": 150,
-    "lock": 300
-  },
   "bar": {
-    "position": "top",
-    "transparent": false,
     "centerAnchor": "omarchy.clock",
     "layout": {
-      "left": [
-        {
-          "id": "omarchy.menu"
-        },
-        {
-          "id": "omarchy.workspaces"
-        },
-        {
-          "id": "sanjar.omnimedia"
-        }
-      ],
       "center": [
         {
           "id": "omarchy.indicators"
         },
         {
-          "id": "omarchy.clock",
           "format": "dddd HH:mm",
           "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
         },
         {
@@ -37,26 +19,37 @@
           "id": "omarchy.weather"
         },
         {
+          "id": "omaplug"
+        },
+        {
           "id": "dizziee.opencode-model-usage"
         },
         {
           "id": "omarchy.microphone"
         },
         {
-          "id": "io.github.ilyazar.plugin-control"
-        },
-        {
+          "defaultView": "Daily",
           "id": "stappmus.stochi",
           "watchlist": [
             "AAPL",
             "NVDA",
             "SPCX",
             "SPY"
-          ],
-          "defaultView": "Daily"
+          ]
         },
         {
           "id": "omarchy.system-update"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "omarchy.workspaces"
+        },
+        {
+          "id": "now-playing"
         }
       ],
       "right": [
@@ -64,10 +57,10 @@
           "id": "omarchy.tray"
         },
         {
-          "id": "io.github.teevans.apple-tv-remote"
+          "id": "io.github.ilyazar.syncthing"
         },
         {
-          "id": "akitaonrails.ai-usagebar"
+          "id": "io.github.teevans.apple-tv-remote"
         },
         {
           "id": "shavanced.notification-center"
@@ -106,15 +99,22 @@
           "id": "omarchy.power"
         }
       ]
-    }
+    },
+    "position": "top",
+    "transparent": false
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
   },
   "plugins": [
     {
-      "id": "b.omashot",
-      "captureMode": "window"
+      "captureMode": "window",
+      "id": "b.omashot"
     },
     {
       "id": "b.okomart"
     }
-  ]
+  ],
+  "version": 1
 }
