@@ -28,6 +28,9 @@
           "id": "omarchy.microphone"
         },
         {
+          "id": "omarchy.system-update"
+        },
+        {
           "defaultView": "Daily",
           "id": "stappmus.stochi",
           "watchlist": [
@@ -36,9 +39,6 @@
             "SPCX",
             "SPY"
           ]
-        },
-        {
-          "id": "omarchy.system-update"
         }
       ],
       "left": [
@@ -46,10 +46,10 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "omarchy.workspaces"
+          "id": "now-playing"
         },
         {
-          "id": "now-playing"
+          "id": "omarchy.workspaces"
         }
       ],
       "right": [

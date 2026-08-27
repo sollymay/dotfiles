@@ -137,7 +137,12 @@ export NVM_DIR="$HOME/.config/nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 export PATH=~/pebble-dev/pebble-sdk-4.6-rc2-linux64/bin:$PATH
+# Disable fzf Ctrl+T binding (used by herdr prefix)
+export FZF_CTRL_T_COMMAND=""
 source <(fzf --zsh)
+# Disable fzf Ctrl+T (used by herdr prefix)
+bindkey -r '^T'
+bindkey '^T' self-insert 2>/dev/null || true
 eval "$(zoxide init zsh)"
 
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!

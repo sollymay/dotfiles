@@ -1,0 +1,50 @@
+#!/bin/bash
+# Unlock the GNOME keyring with the user's login password.
+#
+# On an SDDM-autologin + Hyprland session the PAM auth stack never sees the
+# real password, so the keyring is left unlocked with a blank/default
+# password and apps keep complaining / recreating it. This helper prompts for
+# the password with a graphical dialog and unlocks the (default/login)
+# keyring through the running gnome-keyring-daemon.
+#
+# Run it once at session start, after the keyring daemon is up.
+
+set -u
+
+get_pass() {
+  local out
+  out="$(
+    {
+      printf 'SETDESC Unlock your keyring to continue (login password)\\n'
+      printf 'SETPROMPT Password:\\n'
+      printf 'GETPIN\\n'
+      printf 'BYE\\n'
+    } | pinentry-gtk 2>/dev/null
+  )" || return 1
+
+  # Parse the "D <pin>" data line.
+  local pin=""
+  while IFS= read -r line; do
+    case "$line" in
+      "D "*) pin="${line#D }" ;;
+      "OK"*|"ERR"*) : ;;
+    esac
+  done <<<"$out"
+
+  printf '%s' "$pin"
+}
+
+pin="$(get_pass)"
+if [[ -z "$pin" ]]; then
+  # No password obtained (dialog cancelled/empty): leave things as they are.
+  exit 1
+fi
+
+# Unlock the default collection. --replace takes over from the daemon that
+# PAM auto-started with a blank keyring.
+printf '%s' "$pin" | gnome-keyring-daemon --unlock --replace --components=secrets
+rc=$?
+
+# Never log the password; scrub before exit.
+unset pin
+exit $rc

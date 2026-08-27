@@ -1,3 +1,4 @@
+onboarding = false
 # Mirrors the Omarchy tmux config in config/tmux/tmux.conf
 # tmux session -> herdr workspace, tmux window -> herdr tab, tmux pane -> herdr pane
 
@@ -15,10 +16,10 @@ panel_bg = "black"
 new_cwd = "follow"
 
 [keys]
-prefix = "ctrl+space"
+prefix = "ctrl+t"
 
 # Config and help
-reload_config = "prefix+q"
+reload_config = "prefix+r"
 help = "prefix+?"
 detach = "prefix+d"
 
@@ -26,9 +27,9 @@ detach = "prefix+d"
 copy_mode = "prefix+["
 
 # Panes
-split_horizontal = ["prefix+h", "alt+enter"]
-split_vertical = ["prefix+v", "alt+shift+enter"]
-close_pane = ["prefix+x", "alt+esc"]
+split_horizontal = ["prefix+v", "alt+enter"]
+split_vertical = ["prefix+x", "alt+shift+enter"]
+close_pane = ["prefix+q", "alt+esc"]
 zoom = "prefix+z"
 last_pane = "prefix+;"
 
