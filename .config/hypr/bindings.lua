@@ -91,4 +91,4 @@ o.bind("SHIFT + mouse:275", "Volume down", "omarchy-audio-output-volume lower", 
 o.bind("SUPER + SHIFT + T", "Toggle Todoist", "omarchy-shell shell toggle io.github.aryan-techie.todoist")
 
 -- === Proton VPN ===
-o.bind("SUPER + SHIFT + V", "Proton VPN", "omarchy-shell sollymay.protonvpn toggle")
+o.bind("SUPER + SHIFT + V", "Proton VPN", "omarchy-shell io.github.grichard99.omaproton-vpn toggle")

@@ -57,6 +57,9 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "io.github.grichard99.omaproton-vpn"
+        },
+        {
           "id": "io.github.ilyazar.syncthing"
         },
         {
@@ -70,9 +73,6 @@
         },
         {
           "id": "io.github.aryan-techie.todoist"
-        },
-        {
-          "id": "sollymay.protonvpn"
         },
         {
           "id": "omarchy.tailscale"
@@ -109,8 +109,8 @@
   },
   "plugins": [
     {
-      "captureMode": "window",
-      "id": "b.omashot"
+      "id": "b.omashot",
+      "captureMode": "selection"
     },
     {
       "id": "b.okomart"
