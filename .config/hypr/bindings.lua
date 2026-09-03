@@ -56,11 +56,11 @@ o.bind("SUPER + ALT + F", "Full screen", hl.dsp.window.fullscreen({ mode = "full
 
 -- === Window tiling overrides ===
 
--- SUPER+J was: Toggle window split
+-- SUPER+J was: Toggle window split — now cycle windows clockwise
 hl.unbind("SUPER + J")
 o.bind("SUPER + J", "Cycle windows clockwise", hl.dsp.window.cycle_next())
 
--- SUPER+K was: Keybindings menu
+-- SUPER+K was: Keybindings menu — now cycle windows counter-clockwise
 hl.unbind("SUPER + K")
 o.bind("SUPER + K", "Cycle windows counter-clockwise", hl.dsp.window.cycle_next({ next = false }))
 
