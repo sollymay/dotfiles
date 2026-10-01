@@ -58,3 +58,11 @@ hl.config({
 --     column_width = 0.97,
 --   },
 -- })
+
+-- Always show the cursor, even while typing.
+-- (Omarchy's default hides the pointer on key press.)
+hl.config({
+  cursor = {
+    hide_on_key_press = false,
+  },
+})

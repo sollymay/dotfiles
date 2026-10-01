@@ -19,7 +19,12 @@
           "id": "omarchy.weather"
         },
         {
-          "id": "omaplug"
+          "id": "com.omastorm.radar"
+        },
+        {
+          "id": "omaplug",
+          "autoCheckUpdates": true,
+          "autoCheckIntervalHours": 3
         },
         {
           "id": "dizziee.opencode-model-usage"
@@ -57,6 +62,22 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "placq.proton-drive"
+        },
+        {
+          "id": "omamail",
+          "refreshIntervalSec": 120,
+          "maxMessages": 25,
+          "heavyMessageRendering": "Show plain text first",
+          "contentDirection": "Auto",
+          "defaultQuery": "in:inbox",
+          "notifyNewMail": "On",
+          "oauthPort": 9481,
+          "undoSendSeconds": 10,
+          "unifiedCalendarView": false,
+          "showBarIcon": true
+        },
+        {
           "id": "io.github.grichard99.omaproton-vpn"
         },
         {
@@ -66,10 +87,10 @@
           "id": "io.github.teevans.apple-tv-remote"
         },
         {
-          "id": "shavanced.notification-center"
+          "id": "sollymay.protonmail"
         },
         {
-          "id": "sollymay.protonmail"
+          "id": "shavanced.notification-center"
         },
         {
           "id": "io.github.aryan-techie.todoist"
@@ -110,7 +131,7 @@
   "plugins": [
     {
       "id": "b.omashot",
-      "captureMode": "selection"
+      "captureMode": "window"
     },
     {
       "id": "b.okomart"

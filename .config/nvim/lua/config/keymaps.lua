@@ -17,6 +17,10 @@ map("n", "<leader>dp", "<cmd>lua vim.lsp.diagnostic.goto_prev()<CR>", { noremap 
 map("", "<leader>.", "<cmd>lua vim.lsp.buf.code_action()<CR>", { noremap = true })
 map("", "<leader>r", '<cmd>lua require"renamer".rename()<CR>', { noremap = true })
 
+-- Java
+map("n", "<leader>jr", '<cmd>lua require("java-runner").run_current()<CR>', { desc = "Run current Java main class" })
+map("n", "<leader>js", '<cmd>lua vim.cmd("botright split | terminal mvn -q -o compile 2>&1 | tail -40")<CR>', { desc = "Maven compile output" })
+
 -- Utilities
 map("", "<leader>e", ":TroubleToggle<CR>", { silent = true, noremap = true })
 map("", "<leader>o", ":FlutterOutlineToggle<CR>", { noremap = true })

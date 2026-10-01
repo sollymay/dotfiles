@@ -51,7 +51,7 @@ rename_pane = "prefix+shift+o"
 
 # Windows -> tabs
 new_tab = "prefix+c"
-rename_tab = "prefix+r"
+rename_tab = "prefix+,"
 close_tab = "prefix+k"
 switch_tab = ["prefix+1..9", "alt+1..9"]
 previous_tab = ["prefix+p", "alt+left"]

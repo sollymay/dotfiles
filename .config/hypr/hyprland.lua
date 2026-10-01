@@ -27,3 +27,11 @@ require("default.hypr.toggles")
 
 -- Add any other personal Hyprland configuration below.
 -- o.window("qemu", { workspace = "5" })
+
+-- Always open Beeper on workspace 3.
+o.window("Beeper", { workspace = "3" })
+
+-- Visible cursor theme (Catppuccin Macchiato Pink).
+-- NOTE: requires a relogin to take effect (env vars are read at compositor start).
+hl.env("XCURSOR_THEME", "catppuccin-macchiato-pink-cursors")
+hl.env("HYPRCURSOR_THEME", "catppuccin-macchiato-pink-cursors")

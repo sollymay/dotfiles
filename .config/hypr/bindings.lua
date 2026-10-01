@@ -64,6 +64,11 @@ o.bind("SUPER + J", "Cycle windows clockwise", hl.dsp.window.cycle_next())
 hl.unbind("SUPER + K")
 o.bind("SUPER + K", "Cycle windows counter-clockwise", hl.dsp.window.cycle_next({ next = false }))
 
+-- SUPER+SHIFT+J/K: move the active window one step clockwise / counter-clockwise
+-- through the layout order, matching the SUPER+J / SUPER+K cycle direction.
+o.bind("SUPER + SHIFT + J", "Move window clockwise", hl.dsp.window.swap({ next = true }))
+o.bind("SUPER + SHIFT + K", "Move window counter-clockwise", hl.dsp.window.swap({ prev = true }))
+
 -- SUPER+L was: Toggle workspace layout
 hl.unbind("SUPER + L")
 o.bind("SUPER + L", "Resize window right", hl.dsp.window.resize({ x = 50, y = 0, relative = true }))
