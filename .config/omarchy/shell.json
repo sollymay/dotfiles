@@ -7,19 +7,26 @@
           "id": "omarchy.indicators"
         },
         {
-          "format": "dddd HH:mm",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "omarchy.clock",
-          "verticalFormat": "HH\n—\nmm"
-        },
-        {
-          "id": "omarchy.keyboard-layout"
+          "id": "omarchy.microphone"
         },
         {
           "id": "omarchy.weather"
         },
         {
-          "id": "com.omastorm.radar"
+          "format": "dddd HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n\u2014\nmm"
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "agent-drawer",
+          "refreshIntervalSec": 300,
+          "toggleKey": "SUPER + SHIFT + A",
+          "drawerWidthPct": 40,
+          "drawerHeightPct": 48
         },
         {
           "id": "omaplug",
@@ -27,10 +34,13 @@
           "autoCheckIntervalHours": 3
         },
         {
-          "id": "dizziee.opencode-model-usage"
+          "id": "omarchy.agents"
         },
         {
-          "id": "omarchy.microphone"
+          "id": "oliwier.agent-skills-manager"
+        },
+        {
+          "id": "com.omastorm.radar"
         },
         {
           "id": "omarchy.system-update"
@@ -51,10 +61,10 @@
           "id": "omarchy.menu"
         },
         {
-          "id": "now-playing"
+          "id": "omarchy.workspaces"
         },
         {
-          "id": "omarchy.workspaces"
+          "id": "now-playing"
         }
       ],
       "right": [
@@ -102,9 +112,6 @@
           "id": "yuters.flight-radar"
         },
         {
-          "id": "omarchy.agents"
-        },
-        {
           "id": "omarchy.bluetooth"
         },
         {
@@ -135,6 +142,9 @@
     },
     {
       "id": "b.okomart"
+    },
+    {
+      "id": "ambient-agent"
     }
   ],
   "version": 1

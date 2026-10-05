@@ -1,7 +1,7 @@
 # Omarchy plugin sources — re-clone with: omarchy plugin clone <url>
+agent-drawer https://github.com/sollymay/agent-drawer
 b.okomart https://github.com/brianblakely/omarchy-plugins
 b.omashot https://github.com/brianblakely/omashot.git
-dizziee.opencode-model-usage https://github.com/JJDizz1L/dizziee.opencode-model-usage
 io.github.aryan-techie.todoist https://github.com/aryan-techie/omarchy-todoist.git
 io.github.ilyazar.syncthing https://github.com/ilyaZar/omarchy-syncthing
 io.github.grichard99.omaproton-vpn https://github.com/grichard99/omaproton-vpn

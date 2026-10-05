@@ -2,10 +2,10 @@
 .*/
 
 # Cloned plugin repos (re-installable via sources.txt)
+agent-drawer/
 akitaonrails.ai-usagebar/
 b.okomart/
 b.omashot/
-dizziee.opencode-model-usage/
 io.github.aryan-techie.todoist/
 io.github.ilyazar.plugin-control/
 io.github.teevans.apple-tv-remote/
