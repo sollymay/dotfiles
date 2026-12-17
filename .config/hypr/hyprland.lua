@@ -72,3 +72,9 @@ o.window("org.omarchy.agent-drawer", {
 -- NOTE: requires a relogin to take effect (env vars are read at compositor start).
 hl.env("XCURSOR_THEME", "catppuccin-macchiato-pink-cursors")
 hl.env("HYPRCURSOR_THEME", "catppuccin-macchiato-pink-cursors")
+
+-- No window controls: Omarchy's titlebars (floating windows) are the only
+-- thing drawing close/tile/maximize/minimize buttons, so leave the plugin off.
+-- This must stay at the end, after require("default.hypr.toggles"), because
+-- that is what reloads the titlebar options and would turn them back on.
+hl.config({ plugin = { hyprbars = { enabled = false } } })

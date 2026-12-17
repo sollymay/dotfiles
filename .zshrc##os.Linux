@@ -1,6 +1,3 @@
-case $- in *i*)
-    [ -z "$TMUX" ] && exec tmux
-esac
 export TERM="xterm-256color"
 [[ -d /opt/brew/share/zsh/site-functions/ ]] && fpath+=(/opt/brew/share/zsh/site-functions/)
 [[ -d /opt/homebrew/share/zsh/site-functions/ ]] && fpath+=(/opt/homebrew/share/zsh/site-functions/)
@@ -146,5 +143,6 @@ bindkey '^T' self-insert 2>/dev/null || true
 eval "$(zoxide init zsh)"
 
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
+export LANG=en_US.UTF-8
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"

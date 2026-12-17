@@ -98,6 +98,13 @@ o.bind("SUPER + SHIFT + T", "Toggle Todoist", "omarchy-shell shell toggle io.git
 -- === Proton VPN ===
 o.bind("SUPER + SHIFT + V", "Proton VPN", "omarchy-shell io.github.grichard99.omaproton-vpn toggle")
 
+-- === File manager override (use Flea instead of default Folio launcher) ===
+hl.unbind("SUPER + SHIFT + F")
+o.bind("SUPER + SHIFT + F", "File manager", "uwsm-app -- flea --gui")
+
+hl.unbind("SUPER + ALT + SHIFT + F")
+o.bind("SUPER + ALT + SHIFT + F", "File manager (cwd)", "uwsm-app -- flea --gui \"$(omarchy-cmd-terminal-cwd)\"")
+
 -- omaplug-shortcut-start: omaplug
 hl.unbind("SUPER + SHIFT + A")
 o.bind("SUPER + SHIFT + A", "Omaplug: omaplug", "omarchy-shell shell toggle omaplug")
@@ -109,3 +116,10 @@ o.bind("SUPER + SHIFT + A", "Omaplug: omaplug", "omarchy-shell shell toggle omap
 hl.unbind("SUPER + SHIFT + A")
 o.bind("SUPER + SHIFT + A", "Agent Drawer", "omarchy-shell -q agent-drawer drawerToggle")
 -- agent-drawer-bind-end
+
+-- Dictation keys from before Alt + Space and Right Alt became the defaults.
+-- Remove these lines to give the keys back to applications.
+if o.dictation_installed and o.dictation_installed() then
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
+end

@@ -9,7 +9,8 @@ name = "terminal"
 [theme.custom]
 # The active tab is drawn as panel_bg text on an accent background, so panel_bg
 # has to be dark for it to read - same colors as status-left's "#[fg=black,bg=blue]"
-panel_bg = "black"
+panel_bg = "reset"
+surface_dim = "black"
 
 [terminal]
 # Matches -c "#{pane_current_path}" on every split, window, and session
@@ -29,7 +30,7 @@ copy_mode = "prefix+["
 # Panes
 split_horizontal = ["prefix+v", "alt+enter"]
 split_vertical = ["prefix+x", "alt+shift+enter"]
-close_pane = ["prefix+q", "alt+esc"]
+close_pane = ["prefix+shift+q", "alt+esc"]
 zoom = "prefix+z"
 last_pane = "prefix+;"
 
@@ -52,7 +53,7 @@ rename_pane = "prefix+shift+o"
 # Windows -> tabs
 new_tab = "prefix+c"
 rename_tab = "prefix+,"
-close_tab = "prefix+k"
+close_tab = "prefix+q"
 switch_tab = ["prefix+1..9", "alt+1..9"]
 previous_tab = ["prefix+p", "alt+left"]
 next_tab = ["prefix+n", "alt+right"]
@@ -67,6 +68,13 @@ rename_workspace = "prefix+shift+r"
 close_workspace = "prefix+shift+k"
 previous_workspace = ["prefix+shift+p", "alt+up"]
 next_workspace = ["prefix+shift+n", "alt+down"]
+
+# herdr-bar: fuzzy command bar (opens in a popup)
+[[keys.command]]
+key = "prefix+k"
+type = "plugin_action"
+command = "herdr-bar.open"
+description = "command bar"
 
 [ui]
 accent = "blue"
@@ -94,3 +102,7 @@ tab_bar_right = [{ type = "zoom" }, { type = "hostname" }]
 # the basename of the pane cwd. This is what Hyprland shows in the group bar,
 # and it resolves on the server so remote sessions name the remote host.
 window_title = "{hostname}: {workspace}"
+
+status_indicators = "symbols"
+[update]
+version_check = false

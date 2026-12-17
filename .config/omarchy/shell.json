@@ -1,8 +1,23 @@
 {
   "bar": {
-    "centerAnchor": "omarchy.clock",
     "layout": {
       "center": [
+        {
+          "id": "omarchy.clock",
+          "format": "ddd d MMM HH:mm",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerBegin": [
+        {
+          "drawerHeightPct": 47,
+          "drawerWidthPct": 39,
+          "id": "agent-drawer",
+          "launcher": "herdr",
+          "refreshIntervalSec": 270,
+          "toggleKey": "SUPER + SHIFT + A"
+        },
         {
           "id": "omarchy.indicators"
         },
@@ -13,31 +28,42 @@
           "id": "omarchy.weather"
         },
         {
-          "format": "dddd HH:mm",
-          "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "omarchy.clock",
-          "verticalFormat": "HH\n\u2014\nmm"
-        },
-        {
-          "id": "omarchy.keyboard-layout"
-        },
-        {
-          "id": "agent-drawer",
-          "refreshIntervalSec": 300,
-          "toggleKey": "SUPER + SHIFT + A",
-          "drawerWidthPct": 40,
-          "drawerHeightPct": 48
-        },
-        {
-          "id": "omaplug",
-          "autoCheckUpdates": true,
-          "autoCheckIntervalHours": 3
+          "id": "oliwier.agent-skills-manager"
         },
         {
           "id": "omarchy.agents"
+        }
+      ],
+      "centerEnd": [
+        {
+          "cities": [
+            {
+              "name": "New York",
+              "zone": "America/New_York"
+            },
+            {
+              "name": "London",
+              "zone": "Europe/London"
+            },
+            {
+              "name": "Dubai",
+              "zone": "Asia/Dubai"
+            },
+            {
+              "name": "Tokyo",
+              "zone": "Asia/Tokyo"
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles"
+            }
+          ],
+          "id": "omarchy.elsewhen"
         },
         {
-          "id": "oliwier.agent-skills-manager"
+          "autoCheckIntervalHours": 3,
+          "autoCheckUpdates": true,
+          "id": "io.github.fross100.omaplug"
         },
         {
           "id": "com.omastorm.radar"
@@ -72,20 +98,26 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "sollymay.parasha"
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
           "id": "placq.proton-drive"
         },
         {
-          "id": "omamail",
-          "refreshIntervalSec": 120,
-          "maxMessages": 25,
-          "heavyMessageRendering": "Show plain text first",
           "contentDirection": "Auto",
           "defaultQuery": "in:inbox",
+          "heavyMessageRendering": "Show plain text first",
+          "id": "omamail",
+          "maxMessages": 25,
           "notifyNewMail": "On",
           "oauthPort": 9481,
+          "refreshIntervalSec": 120,
+          "showBarIcon": true,
           "undoSendSeconds": 10,
-          "unifiedCalendarView": false,
-          "showBarIcon": true
+          "unifiedCalendarView": false
         },
         {
           "id": "io.github.grichard99.omaproton-vpn"
@@ -100,9 +132,6 @@
           "id": "sollymay.protonmail"
         },
         {
-          "id": "shavanced.notification-center"
-        },
-        {
           "id": "io.github.aryan-techie.todoist"
         },
         {
@@ -112,10 +141,16 @@
           "id": "yuters.flight-radar"
         },
         {
+          "id": "wicky14.notification-center"
+        },
+        {
           "id": "omarchy.bluetooth"
         },
         {
           "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.mv7plus"
         },
         {
           "id": "omarchy.audio"
@@ -126,10 +161,14 @@
         {
           "id": "omarchy.power"
         }
-      ]
+      ],
+      "tray": []
     },
     "position": "top",
     "transparent": false
+  },
+  "dock": {
+    "visibility": "first-app"
   },
   "idle": {
     "lock": 300,
@@ -137,14 +176,17 @@
   },
   "plugins": [
     {
-      "id": "b.omashot",
-      "captureMode": "window"
+      "captureMode": "window",
+      "id": "b.omashot"
     },
     {
       "id": "b.okomart"
     },
     {
       "id": "ambient-agent"
+    },
+    {
+      "id": "io.voxtype.settings"
     }
   ],
   "version": 1
